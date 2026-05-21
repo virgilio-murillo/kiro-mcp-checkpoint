@@ -2,8 +2,8 @@
 name = "kiro-checkpoint"
 version = "0.1.0"
 description = "Shadow git checkpoint MCP server for Kiro CLI"
-requires-python = ">=3.10"
-dependencies = ["mcp[cli]>=1.0.0"]
+requires-python = ">=3.12,<3.13"
+dependencies = ["mcp[cli]==1.27.0"]
 
 [build-system]
 requires = ["hatchling"]
